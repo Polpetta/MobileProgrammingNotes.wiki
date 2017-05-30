@@ -1,6 +1,7 @@
 # Collaborare
 
 Il template presenta un metodo semplice e automatico per la compilazione. Per funzionare correttamente però è necessario avere installato i seguenti gli strumenti:
+- Linux
 - Make
 - Latexmk
 - Latex
